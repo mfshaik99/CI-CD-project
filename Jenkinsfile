@@ -9,7 +9,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/mfshaik99/student-webapp.git'
+                git branch: 'main', url: 'https://github.com/mfshaik99/CI-CD-project.git'
             }
         }
 
